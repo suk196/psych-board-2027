@@ -1,0 +1,25 @@
+{
+  "name": "2027 정신건강의학과 전문의 문제집",
+  "short_name": "정신과 2027",
+  "description": "2027 제70차 정신건강의학과 전문의 시험 기출 1,177 + 실전연습 340",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D3B2E",
+  "theme_color": "#0D3B2E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
